@@ -5,7 +5,7 @@ Solana DApp for launching tokens using Pump.fun architecture and Meteora liquidi
 A modular Solana token launchpad bridging Pump.fun and Meteora protocols
 
 ## Contact
-- [Telegram](https://t.me/idioRusty)
+- [Telegram](https://t.me/Sakamoto115)
 
 ## Example
 
