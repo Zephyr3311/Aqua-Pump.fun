@@ -17,6 +17,7 @@ A modular Solana token launchpad bridging Pump.fun and Meteora protocols
 
 - ### Bonding Curve Price Logic :
 The protocol implements a constant product linear bonding curve (x * y = k) and ensures price discovery and continuous liquidity for the token.
+
 When the bonding curve accumulates 85 SOL total remaining token migrated to meteora.
 
 - ### Dynamic Fee Structure :
